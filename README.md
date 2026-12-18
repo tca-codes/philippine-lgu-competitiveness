@@ -66,5 +66,5 @@ Python · pandas · NumPy · scikit-learn · Matplotlib · Seaborn · Jupyter ·
 
 ---
 
-*Final project for a Machine Learning course at Fordham University.* Built by **Tricci Angeles**.
+*Final project for a Machine Learning course at Fordham University.* Built by **Patricia Angeles**.
 Data: [DTI Cities and Municipalities Competitiveness Index](https://cmci.dti.gov.ph).
